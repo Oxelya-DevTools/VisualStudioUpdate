@@ -2,15 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Visual Studio Code Updates</title>
   <id>https://oxelya-devtools.github.io/VisualStudioUpdate/vscode.atom</id>
-  <updated>2026-11-28T13:55:48.0000000+00:00</updated>
+  <updated>2026-11-29T11:23:35.0000000+00:00</updated>
   <link rel="self" href="https://oxelya-devtools.github.io/VisualStudioUpdate/vscode.atom" />
   <entry>
-    <title>VS Code Insiders: Build adf84acb</title>
-    <id>https://github.com/microsoft/vscode/commit/adf84acb33e978b8c78cb4c9d2f7343766b1d315</id>
-    <link href="https://github.com/microsoft/vscode/commit/adf84acb33e978b8c78cb4c9d2f7343766b1d315" />
-    <published>2026-11-28T13:55:48.0000000+00:00</published>
-    <updated>2026-11-28T13:55:48.0000000+00:00</updated>
-    <summary>agentHost: report Dev Container forwarding setup and use in telemetry (#350838)</summary>
+    <title>VS Code Insiders: Build 03643810</title>
+    <id>https://github.com/microsoft/vscode/commit/03643810775dbd9182e542164153de9cd1cc2e3e</id>
+    <link href="https://github.com/microsoft/vscode/commit/03643810775dbd9182e542164153de9cd1cc2e3e" />
+    <published>2026-11-29T11:23:35.0000000+00:00</published>
+    <updated>2026-11-29T11:23:35.0000000+00:00</updated>
+    <summary>agentHost: regression fix: hide the Main Folder pill, offer Worktree Folders only for several folders (#350551) (#350999)</summary>
+  </entry>
+  <entry>
+    <title>VS Code Insiders: Build 5b559f54</title>
+    <id>https://github.com/microsoft/vscode/commit/5b559f54b08a9ba295c1411b1025dd05a6b38f9e</id>
+    <link href="https://github.com/microsoft/vscode/commit/5b559f54b08a9ba295c1411b1025dd05a6b38f9e" />
+    <published>2026-11-28T21:18:59.0000000+00:00</published>
+    <updated>2026-11-28T21:18:59.0000000+00:00</updated>
+    <summary>Go to Selection Anchor: reveal the anchor position (#350427)</summary>
   </entry>
   <entry>
     <title>VS Code: Version 1.148.0</title>
