@@ -2,23 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Visual Studio Code Updates</title>
   <id>https://oxelya-devtools.github.io/VisualStudioUpdate/vscode.atom</id>
-  <updated>2026-12-02T02:03:53.0000000+00:00</updated>
+  <updated>2026-12-03T05:54:22.0000000+00:00</updated>
   <link rel="self" href="https://oxelya-devtools.github.io/VisualStudioUpdate/vscode.atom" />
   <entry>
-    <title>VS Code Insiders: Build 3d074b33</title>
-    <id>https://github.com/microsoft/vscode/commit/3d074b3362eb67c57883f8884888925a501e4d9d</id>
-    <link href="https://github.com/microsoft/vscode/commit/3d074b3362eb67c57883f8884888925a501e4d9d" />
-    <published>2026-12-02T02:03:53.0000000+00:00</published>
-    <updated>2026-12-02T02:03:53.0000000+00:00</updated>
-    <summary>agentHost: bump Copilot SDK to 2.0.6-preview.0 (#351525)</summary>
+    <title>VS Code Insiders: Build 14b51783</title>
+    <id>https://github.com/microsoft/vscode/commit/14b517830d7f7b814634fb3b104680c2a1f9f102</id>
+    <link href="https://github.com/microsoft/vscode/commit/14b517830d7f7b814634fb3b104680c2a1f9f102" />
+    <published>2026-12-03T05:54:22.0000000+00:00</published>
+    <updated>2026-12-03T05:54:22.0000000+00:00</updated>
+    <summary>mcp: show server controls in the Copilot CLI mcp-config.json (#351701)</summary>
   </entry>
   <entry>
-    <title>VS Code Insiders: Build ef59e43f</title>
-    <id>https://github.com/microsoft/vscode/commit/ef59e43fb453f607dc14490dcb59111215917186</id>
-    <link href="https://github.com/microsoft/vscode/commit/ef59e43fb453f607dc14490dcb59111215917186" />
-    <published>2026-12-01T23:39:52.0000000+00:00</published>
-    <updated>2026-12-01T23:39:52.0000000+00:00</updated>
-    <summary>Add OAuth 2.1 Entra authorization server (#351538)</summary>
+    <title>VS Code Insiders: Build 7b3cc418</title>
+    <id>https://github.com/microsoft/vscode/commit/7b3cc418998be2d4570c742e6427e4109fb46a82</id>
+    <link href="https://github.com/microsoft/vscode/commit/7b3cc418998be2d4570c742e6427e4109fb46a82" />
+    <published>2026-12-02T23:24:55.0000000+00:00</published>
+    <updated>2026-12-02T23:24:55.0000000+00:00</updated>
+    <summary>sessions: add Manage Remote Hosts to the Automations view options (#351691)</summary>
+  </entry>
+  <entry>
+    <title>VS Code: Version 1.149.0</title>
+    <id>https://github.com/microsoft/vscode/releases/tag/1.149.0</id>
+    <link href="https://github.com/microsoft/vscode/releases/tag/1.149.0" />
+    <published>2026-12-02T14:32:49.0000000+00:00</published>
+    <updated>2026-12-02T14:32:49.0000000+00:00</updated>
+    <summary>Visual Studio Code stable release 1.149.0.</summary>
   </entry>
   <entry>
     <title>VS Code: Version 1.148.0</title>
@@ -251,13 +259,5 @@
     <published>2026-07-22T17:39:17.0000000+00:00</published>
     <updated>2026-07-22T17:39:17.0000000+00:00</updated>
     <summary>Visual Studio Code stable release 1.130.0.</summary>
-  </entry>
-  <entry>
-    <title>VS Code: Version 1.129.1</title>
-    <id>https://github.com/microsoft/vscode/releases/tag/1.129.1</id>
-    <link href="https://github.com/microsoft/vscode/releases/tag/1.129.1" />
-    <published>2026-07-17T21:32:58.0000000+00:00</published>
-    <updated>2026-07-17T21:32:58.0000000+00:00</updated>
-    <summary>Visual Studio Code stable release 1.129.1.</summary>
   </entry>
 </feed>
