@@ -1,6 +1,6 @@
 # Visual Studio Code Timeline
 
-Updated: 2026-12-04T14:18:48.0000000+00:00 (UTC)
+Updated: 2026-12-05T12:30:16.0000000+00:00 (UTC)
 
 Roadmap window: **only months with published releases**.
 
@@ -30,16 +30,16 @@ gantt
     Nov 25 · Version 1.148.0 : done, vscode2026112513, 2026-11-25, 20d
     Dec 02 · Version 1.149.0 : done, vscode2026120214, 2026-12-02, 20d
     section VS Code Insiders
-    Dec 03 · Build db3bca93 : active, vscodeinsiders202612030, 2026-12-03, 20d
-    Dec 04 · Build eb044a63 (current) : active, vscodeinsiders202612041, 2026-12-04, 20d
+    Dec 04 · Build 104de4e6 : active, vscodeinsiders202612040, 2026-12-04, 20d
+    Dec 05 · Build d70ca378 (current) : active, vscodeinsiders202612051, 2026-12-05, 20d
 ```
 
 ## Releases
 
 | Date (UTC) | Channel | Version | Release notes |
 | --- | --- | --- | --- |
-| 2026-12-04 | VS Code Insiders | Build eb044a63 | [Open](https://github.com/microsoft/vscode/commit/eb044a63123b16526c7178647a37f29239bf6518) |
-| 2026-12-03 | VS Code Insiders | Build db3bca93 | [Open](https://github.com/microsoft/vscode/commit/db3bca93a7ca8907e200811df34312d66bfd1c3d) |
+| 2026-12-05 | VS Code Insiders | Build d70ca378 | [Open](https://github.com/microsoft/vscode/commit/d70ca378e048df28af1ac61059254ca30f229131) |
+| 2026-12-04 | VS Code Insiders | Build 104de4e6 | [Open](https://github.com/microsoft/vscode/commit/104de4e6660324b91ba796d486f0bbf3bd984d16) |
 | 2026-12-02 | VS Code | Version 1.149.0 | [Open](https://github.com/microsoft/vscode/releases/tag/1.149.0) |
 | 2026-11-25 | VS Code | Version 1.148.0 | [Open](https://github.com/microsoft/vscode/releases/tag/1.148.0) |
 | 2026-11-18 | VS Code | Version 1.147.0 | [Open](https://github.com/microsoft/vscode/releases/tag/1.147.0) |

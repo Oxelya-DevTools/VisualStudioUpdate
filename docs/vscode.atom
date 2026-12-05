@@ -2,23 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Visual Studio Code Updates</title>
   <id>https://oxelya-devtools.github.io/VisualStudioUpdate/vscode.atom</id>
-  <updated>2026-12-04T14:18:48.0000000+00:00</updated>
+  <updated>2026-12-05T12:30:16.0000000+00:00</updated>
   <link rel="self" href="https://oxelya-devtools.github.io/VisualStudioUpdate/vscode.atom" />
   <entry>
-    <title>VS Code Insiders: Build eb044a63</title>
-    <id>https://github.com/microsoft/vscode/commit/eb044a63123b16526c7178647a37f29239bf6518</id>
-    <link href="https://github.com/microsoft/vscode/commit/eb044a63123b16526c7178647a37f29239bf6518" />
-    <published>2026-12-04T14:18:48.0000000+00:00</published>
-    <updated>2026-12-04T14:18:48.0000000+00:00</updated>
-    <summary>sessions: match docked activity bar hover colors (#352000)</summary>
+    <title>VS Code Insiders: Build d70ca378</title>
+    <id>https://github.com/microsoft/vscode/commit/d70ca378e048df28af1ac61059254ca30f229131</id>
+    <link href="https://github.com/microsoft/vscode/commit/d70ca378e048df28af1ac61059254ca30f229131" />
+    <published>2026-12-05T12:30:16.0000000+00:00</published>
+    <updated>2026-12-05T12:30:16.0000000+00:00</updated>
+    <summary>Explain auto effort in the model router card (#352131)</summary>
   </entry>
   <entry>
-    <title>VS Code Insiders: Build db3bca93</title>
-    <id>https://github.com/microsoft/vscode/commit/db3bca93a7ca8907e200811df34312d66bfd1c3d</id>
-    <link href="https://github.com/microsoft/vscode/commit/db3bca93a7ca8907e200811df34312d66bfd1c3d" />
-    <published>2026-12-03T23:47:06.0000000+00:00</published>
-    <updated>2026-12-03T23:47:06.0000000+00:00</updated>
-    <summary>Pick elements through open shadow roots in the integrated browser (#351879)</summary>
+    <title>VS Code Insiders: Build 104de4e6</title>
+    <id>https://github.com/microsoft/vscode/commit/104de4e6660324b91ba796d486f0bbf3bd984d16</id>
+    <link href="https://github.com/microsoft/vscode/commit/104de4e6660324b91ba796d486f0bbf3bd984d16" />
+    <published>2026-12-04T23:29:41.0000000+00:00</published>
+    <updated>2026-12-04T23:29:41.0000000+00:00</updated>
+    <summary>sessions: manage Automations as a phone-first page (#350477)</summary>
   </entry>
   <entry>
     <title>VS Code: Version 1.149.0</title>
